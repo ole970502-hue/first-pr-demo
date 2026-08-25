@@ -1,6 +1,6 @@
 # wordcount
 
-A tiny command-line tool that counts word occurences in a text file and
+A tiny command-line tool that counts word occurrences in a text file and
 prints the 10 most common words.
 
 ## Usage
